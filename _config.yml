@@ -1,0 +1,21 @@
+title: Nootropic & Cognitive Supplement Stack Research
+description: Zero-PII interlinked GitHub Pages documentation and interactive presentation for label-verified nootropic stacking.
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - GEMINI.md
+  - llms.txt
+  - llms-full.txt
+  - .agents
+  - scripts
+  - "*.bak"
+  - "*.tmp"
+  - "*.log"
