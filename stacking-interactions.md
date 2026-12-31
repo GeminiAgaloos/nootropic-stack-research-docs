@@ -1,60 +1,60 @@
 # Stacking Interactions & Safe Cycling Protocols
 
 **Breadcrumb:** [Home (Index)](./index.md) > **Stacking & Interactions**
-**Navigation:** [Home (Index)](./index.md) | [Verified Labels](./verified-labels.md) | **Stacking & Interactions** | [8-Product Comparison](./product-comparisons.md) | [Presentations](./presentations/index.md) | [404 Page](./404.md)
+**Navigation:** [Home (Index)](./index.md) | [Verified Labels](./verified-labels.md) | **Stacking & Interactions** | [Product Comparison](./product-comparisons.md) | [Presentations](./presentations/index.md) | [404 Page](./404.md)
 
-*Updated: `2026-12-31 12:11:00 EST (America/Detroit)`*
+*Version: `v1.1.1` | Updated: `2026-12-31 17:35:00 EST (America/Detroit)`*
 
-## 1. Six-Lane Pathway Collision Audit
+## 1. High-Risk Same-Day Collisions
 
-### Lane 1: Cholinergic System (Highest Collision Risk)
-- **X Brain** contains **AlphaSize Alpha-GPC 50% + Cognizin Citicoline + Bacognize Bacopa + Huperzia Serrata (1% Huperzine A)**.
-- **Alpha BRAIN Black Label** contains **Cognizin Citicoline (250 mg) + Huperzia Serrata (20 mg = 200 mcg Huperzine A)**.
-- **Verdict:** Stacking both on the same day creates a severe cholinergic surplus (multiple choline donors + dual acetylcholinesterase inhibition). Common symptoms include tension headaches, jaw clenching, brain fog, nausea, vivid nightmares, and transient low mood.
+### 1.1 Gorilla Mind Energy Drink + Gorilla Mind Smooth (`DO NOT STACK SAME DAY`)
 
-### Lane 2: Dopaminergic & Catecholaminergic System
-- **Alpha BRAIN Black Label** delivers a full **1,000 mg *Mucuna pruriens* (150 mg L-Dopa)**.
-- **X Brain** adds **Mucuna Pruriens + L-Tyrosine + L-Phenylalanine + Vitamin B6 (P-5-P 10 mg)**.
-- **Verdict:** Combining direct L-Dopa across both bottles risks overstimulation, nausea, irritability, blood pressure shifts, and dopamine receptor downregulation.
+Despite Gorilla Mind Smooth being stimulant-free, verbatim labels reveal **7 overlapping active compounds**:
 
-### Lane 3: BioPerine (Piperine) Cross-Amplification
-- **X Brain** includes **BioPerine (black pepper extract)**, which inhibits glucuronidation, CYP3A4, and P-glycoprotein. Taking X Brain alongside Alpha BRAIN Black Label (or prescription medications) can unpredictably elevate plasma levels and prolong clearance of co-ingested compounds.
+| Overlapping Compound | Gorilla Mind Energy (1 Can) | Gorilla Mind Smooth (5 Caps) | Combined Total | Clinical Ceiling & Risk |
+| :--- | :--- | :--- | :--- | :--- |
+| **Huperzine A** | 200 mcg | 100 mcg (200 mcg @ 10 caps) | **300 mcg** (400 mcg @ 10 caps) | **Exceeds 200 mcg daily ceiling.** ~12-hr elimination half-life causes cholinergic buildup (tension headaches, jaw clenching, nausea, vivid/disrupted sleep). |
+| **Alpha-GPC 50%** | 400 mg (~200 mg pure) | 600 mg (~300 mg pure) | **1,000 mg** (~500 mg pure) | Compounded by 300 mcg AChE inhibition; magnifies cholinergic headache/mood-dip risk. |
+| **Uridine 5'-MP** | 200 mg | 200 mg | **400 mg** | Upper nootropic range; unnecessary duplication. |
+| **Tyrosine Precursors** | 1,000 mg NALT | 1,000 mg L-Tyrosine | **2,000 mg** | High acute catecholamine load alongside 200 mg caffeine. |
+| **Saffron Extract** | 15 mg | 15 mg | **30 mg** | Hits clinical daily ceiling; watch serotonergic interactions. |
+| **L-Theanine** | 100 mg | 100 mg | **200 mg** | Safe overlap, but can blunt sharp focus for some users. |
+| **Active B-Vitamins** | B6 5 mg, B12 5 mcg, B3 16 mg | B6 10 mg, B12 50 mcg, B3 16 mg | **B6 15 mg (25 mg @ 10 caps)** | Watch chronic cumulative B6 across stacks/multivitamins. |
 
-### Lane 4: Neurotrophic & Membrane Synergy (Safe)
-- **Viva Naturals rTG Omega-3** (1,500 mg EPA / 570 mg DHA / 50 mg DPA) pairs synergistically with **Uridine + Citicoline + Phosphatidylserine** (X Brain) and **Citicoline + Lion's Mane + Lutemax 2020** (Alpha BRAIN Black Label). Fat-soluble carotenoids (Lutein/Zeaxanthin) absorb substantially better when taken with omega-3 fats and a meal.
+### 1.2 X Brain + Onnit Alpha BRAIN Black Label (`DO NOT STACK SAME DAY`)
 
-### Lane 5: Vascular & Antiplatelet Consideration
-- **X Brain** includes **Ginkgo Biloba (24%/6%)**, and **Viva Naturals** supplies **2,250 mg rTG Omega-3**. Both have mild antiplatelet effects. Generally well tolerated in healthy adults, but requires medical review before surgery or if taking anticoagulants/antiplatelets.
-
-### Lane 6: Stimulants & Methylxanthines
-- **Alpha BRAIN Black Label:** 25 mg Caffeine Anhydrous.
-- **X Brain:** Decaffeinated CognatiQ + **Theobromine** (mild cacao methylxanthine).
-- **Frog Fuel Energized (Red):** 80-120 mg Green Coffee Bean caffeine (choose **Frog Fuel Power Blue, 0 mg caffeine** for stimulant-free pairing).
+Direct bottle photography confirmed **6 overlapping actives** (Cognizin Citicoline, SerinAid Phosphatidylserine, L-Theanine, Mucuna pruriens L-Dopa, Huperzia serrata / Huperzine A, plus L-Leucine), compounded by **BioPerine (piperine)** in X Brain inhibiting CYP3A4/P-gp clearance of Black Label's 150 mg L-Dopa and 200 mcg Huperzine A.
 
 ## 2. Master Stacking Compatibility Matrix
 
-| Combination | Verdict | Guidance |
+| Pair / Combination | Verdict | Mechanistic Rationale |
 | :--- | :--- | :--- |
-| **X Brain + Alpha BRAIN Black Label** | **DO NOT STACK SAME DAY** | Alternate weekdays only; never co-ingest |
-| **Viva Naturals Omega-3 + X Brain** | **SAFE / SYNERGISTIC** | Take Omega-3 with a meal; monitor Ginkgo + Omega-3 if on blood thinners |
-| **Viva Naturals Omega-3 + Alpha BRAIN Black Label** | **SAFE / SYNERGISTIC** | Take together with a light fat-containing meal for optimal carotenoid & phospholipid uptake |
-| **Frog Fuel (Blue, 0 mg caf) + Either Nootropic** | **SAFE / SYNERGISTIC** | Zero neurotransmitter overlap; take post-workout or midday |
-| **Neuriva Ultra + Alpha BRAIN Black Label** | **CAUTION** | Overlaps Phosphatidylserine; halve Black Label (2 caps) if combined |
-| **Neuriva Ultra + X Brain** | **REDUNDANT / AVOID** | X Brain already includes CognatiQ (coffee fruit BDNF), SerinAid PS, B6, and B12 |
-| **Qualia Mind + X Brain or Black Label** | **DO NOT STACK** | Severe duplication of choline, Huperzine A, PQQ, Rhodiola, and Bacopa |
+| **Gorilla Mind Energy + Magtein & Lion's Mane (`VS-6904`)** | **SAFE / SYNERGISTIC** | Zero overlap; adds BBB-crossing magnesium (synaptic density) + Lion's Mane (NGF). |
+| **Gorilla Mind Energy + Viva Naturals rTG Omega-3** | **SAFE / SYNERGISTIC** | rTG DHA/EPA/DPA completes the **Kennedy Pathway** alongside Uridine + Alpha-GPC. |
+| **Gorilla Mind Energy + Vthrive `VS-5815` (if zero Hup-A)** | **CONDITIONAL** | Adds **NeuroFactor (BDNF)** + **Synapsa Bacopa**; verify bottle has zero Huperzine A/Alpha-GPC and note Ginkgo + Omega-3 mild antiplatelet caution. |
+| **Gorilla Mind Energy + Gorilla Mind Smooth (`GMD-16700`)** | **DO NOT STACK** | **7 active overlaps** (300 mcg Hup-A, 1,000 mg Alpha-GPC 50%, 400 mg UMP, 2,000 mg tyrosine, 30 mg Saffron). Use Smooth on non-Energy days only. |
+| **Gorilla Mind Energy + Gorilla Mind Nootropic (`GMD-12862`)** | **DO NOT STACK** | Same 7 overlaps **plus 350 mg total caffeine** (500 mg @ 10 caps). |
+| **X Brain + Alpha BRAIN Black Label** | **DO NOT STACK** | **6 direct active overlaps** + BioPerine amplification. Alternate weekdays only. |
+| **Viva Naturals Omega-3 + X Brain or Black Label** | **SAFE / SYNERGISTIC** | Kennedy pathway + fat-soluble Lutemax 2020 absorption (note Ginkgo + Omega-3 antiplatelet caution). |
+| **Frog Fuel Power (Blue) + Any Primary Engine** | **SAFE / SYNERGISTIC** | 15 g nano-hydrolyzed collagen, zero overlap. Count Red (80–120 mg caffeine) toward <=400 mg/day cap. |
 
-## 3. Recommended Weekly Alternating & Cycling Schedule
+## 3. Recommended Weekly Cycling Protocols
 
-| Day | Morning Anchor (With Meal) | Primary Cognitive Engine (Pick ONE) | Recovery (Optional) |
-| :--- | :--- | :--- | :--- |
-| **Monday** | Viva Naturals Omega-3 (2 softgels) | **X Brain** (start 3 caps; max 6 caps) | Frog Fuel Blue (15 g collagen) |
-| **Tuesday** | Viva Naturals Omega-3 (2 softgels) | **Alpha BRAIN Black Label** (start 2 caps; max 4 caps) | Frog Fuel Blue (15 g collagen) |
-| **Wednesday** | Viva Naturals Omega-3 (2 softgels) | **X Brain** | Frog Fuel Blue (15 g collagen) |
-| **Thursday** | Viva Naturals Omega-3 (2 softgels) | **Alpha BRAIN Black Label** | Frog Fuel Blue (15 g collagen) |
-| **Friday** | Viva Naturals Omega-3 (2 softgels) | **X Brain** or **Alpha BRAIN Black Label** | Frog Fuel Blue (15 g collagen) |
-| **Saturday** | Viva Naturals Omega-3 (2 softgels) | **OFF (Washout Day)** | Frog Fuel Blue (optional) |
-| **Sunday** | Viva Naturals Omega-3 (2 softgels) | **OFF (Washout Day)** | Frog Fuel Blue (optional) |
+### Option A: Alternating-Day Capsule Protocol (X Brain + Black Label + Omega-3)
+
+- **Daily Foundation (With a Meal):** Viva Naturals rTG Omega-3 (2 softgels) + optional Frog Fuel Power (Blue).
+- **Primary Engine (Choose ONE Per Weekday):** **Mon/Wed/Fri:** X Brain (3–6 caps) | **Tue/Thu:** Onnit Alpha BRAIN Black Label (2–4 caps).
+- **Sat/Sun Washout:** Zero X Brain and zero Black Label; continue Omega-3 daily.
+
+### Option B: Gorilla Mind Energy Drink Synergistic Vitamin Shoppe Protocol
+
+- **Primary Engine (Max 1 Can; Never Stack With Smooth/Nootropic/X Brain/Alpha BRAIN):** Gorilla Mind Energy Drink (`GMD-11675`).
+- **Same-Day Zero-Overlap Partners:**
+  - **Viva Naturals rTG Omega-3** (2 softgels with meal) — completes Kennedy Pathway with Energy's Uridine + Alpha-GPC.
+  - **The Vitamin Shoppe Magtein + Lion's Mane (`VS-6904`)** (2 caps AM + 2 caps PM, or 4 caps PM) — adds synaptic magnesium + NGF.
+- **Caffeine-Free Alternate Weekdays:** Swap Gorilla Mind Energy Drink for **Gorilla Mind Smooth (`GMD-16700`, 5 caps)**.
+- **Sat/Sun Washout:** Skip all Huperzine A products; continue Omega-3 and Magtein + Lion's Mane.
 
 ---
 
-**Navigation:** [<- Verified Labels](./verified-labels.md) | [Home (Index)](./index.md) | **Stacking & Interactions** | [8-Product Comparison ->](./product-comparisons.md) | [Presentations](./presentations/index.md) | [404 Page](./404.md)
+**Navigation:** [<- Verified Labels](./verified-labels.md) | [Home (Index)](./index.md) | **Stacking & Interactions** | [Product Comparison ->](./product-comparisons.md) | [Presentations](./presentations/index.md) | [404 Page](./404.md)
